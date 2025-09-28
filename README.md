@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Inni 👋  
+**Database Engineer | Data Analyst | Applied Computer Science Student**
 
-<!--
-**innisumaiya/innisumaiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Passionate about **database design, SQL optimization, and data pipelines**.  
+💻 Skilled in **MySQL, PostgreSQL, SQL Server, MongoDB, Python, and ETL processes**.  
+📊 Exploring **data warehousing & analytics** for real-world problems.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- **Databases:** MySQL | PostgreSQL | SQL Server | Oracle | MongoDB  
+- **Languages:** SQL | Python  
+- **Tools:** Git | Docker | Power BI | Excel  
+
+---
+
+## 📂 Featured Projects
+🔹 [Hospital Management Database](https://github.com/your-username/hospital-db)  
+🔹 [Advanced SQL Queries Collection](https://github.com/your-username/sql-queries)  
+🔹 [ETL Pipeline with PostgreSQL](https://github.com/your-username/etl-pipeline)  
+
+---
+
+📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/yourprofile) | [Email](mailto:your@email.com)  
